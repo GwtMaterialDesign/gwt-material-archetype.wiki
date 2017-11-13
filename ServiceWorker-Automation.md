@@ -73,4 +73,4 @@
 > Note that under scripts property - you must specify the generate phase and point to your sw.builder.js which we will discuss on Step 3.
 
 ## Step 3 : Builder and Templates
-- There are two main js files in order to generate our `service-worker.js` namely the `sw-builder.js` (To build our ServiceWorker js) and the `sw-template` (Our base template for the service worker) which are located under `bin` directory
+- There are two js files that we need in order to generate our `service-worker.js` namely the [sw-builder.js](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js) (To build our ServiceWorker js) and the [sw-template](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-template.js) (Our base template for the service worker) which are located under [bin](https://github.com/GwtMaterialDesign/gwt-material-pwa/tree/master/bin) directory.
