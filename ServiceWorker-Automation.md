@@ -95,4 +95,9 @@ mvn clean install
 
 ```
 
-Once done installing, you will notice that the node directories are visible to your project root directories. See below.
+Once done installing the sw-builder.js will generate now your ```service-worker.js``` located in your target directory
+
+<img src="https://i.imgur.com/NQVSnAH.png" />
+
+Sample generated [service-worker.js](https://gist.github.com/kevzlou7979/5e073751c5700aa7874ed11962e9f238)
+
