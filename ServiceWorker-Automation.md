@@ -89,3 +89,10 @@ Project Root
 > By default the service worker generates all caches with all files with types [html|css|js|gif|png|jpeg](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js#L21)
 
 ## Step 4 : Once everything is setup you may now proceed installing your application by running this command:
+
+```
+mvn clean install
+
+```
+
+Once done installing, you will notice that the node directories are visible to your project root directories. See below.
