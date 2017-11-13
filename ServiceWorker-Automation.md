@@ -1,5 +1,16 @@
+## Architecture
+<pre>
+Project Root 
+  |-- bin
+      |-- sw-builder.js
+      |-- sw-template.js
+  |-- src
+  |-- package.json
+  |-- pom.xml
+
+</pre>
 ## Step 1 : Front End Maven Plugin
-- At first we will use [Front End Maven Plugin](https://github.com/eirslett/frontend-maven-plugin) to install [NodeJs](https://nodejs.org/en/) for later automation on our service-worker.js. This plugin will let you use Node.js and its libraries in your build process without installing Node/NPM globally for your build system
+- Open your pom.xml and add [Front End Maven Plugin](https://github.com/eirslett/frontend-maven-plugin) to install [NodeJs](https://nodejs.org/en/) for later automation on our service-worker.js. This plugin will let you use Node.js and its libraries in your build process without installing Node/NPM globally for your build system
 
 ```xml
             <plugin>
@@ -74,3 +85,5 @@
 
 ## Step 3 : Builder and Templates
 - There are two js files that we need in order to generate our `service-worker.js` namely the [sw-builder.js](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js) (To build our ServiceWorker js) and the [sw-template](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-template.js) (Our base template for the service worker) which are located under [bin](https://github.com/GwtMaterialDesign/gwt-material-pwa/tree/master/bin) directory.
+
+> By default the service worker generates all caches with all files with types [html|css|js|gif|png|jpeg](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js#L21)
