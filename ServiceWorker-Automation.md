@@ -101,3 +101,9 @@ Once done installing the sw-builder.js will generate now your ```service-worker.
 
 Sample generated [service-worker.js](https://gist.github.com/kevzlou7979/5e073751c5700aa7874ed11962e9f238)
 
+## Running your project
+```
+mvn gwt:codeserver
+```
+
+And that's it, every time you package or install your project it will generate a brand new service worker into your app and GMD allows to receive any updates and prompt the user that they have a new cache update and the app will tell the user that they need to refresh the app.
