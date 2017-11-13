@@ -87,3 +87,5 @@ Project Root
 - There are two js files that we need in order to generate our `service-worker.js` namely the [sw-builder.js](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js) (To build our ServiceWorker js) and the [sw-template](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-template.js) (Our base template for the service worker) which are located under [bin](https://github.com/GwtMaterialDesign/gwt-material-pwa/tree/master/bin) directory.
 
 > By default the service worker generates all caches with all files with types [html|css|js|gif|png|jpeg](https://github.com/GwtMaterialDesign/gwt-material-pwa/blob/master/bin/sw-builder.js#L21)
+
+## Step 4 : Once everything is setup you may now proceed installing your application by running this command:
